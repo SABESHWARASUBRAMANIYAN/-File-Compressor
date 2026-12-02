@@ -4,16 +4,18 @@
 # Text File Compressor Web App
 
 * Uses Huffman Coding for Text Compression
-* Made with JAVASCRIPT , HTML and CSS
+* Made with Python, TCP/IP, DNS, TLS, Huffman Coding, SHA-256, Socket Programming
 * Website Link : https://sam15jain.github.io/file_compressor/
 
 ## About
 
-* Performs Lossless compression and decompression of .txt files using Huffman Coding technique .
-* Each character is assigned a unique variable length binary code, instead of its 8-bit representation, with more frequent characters having smaller codes. A Huffman Tree is created and stored to generate and decode these codes.
-* Compression ratio usually improves as the file size increases.
-* The website is made responsive (with HTML and CSS ) and interactive (with JavaScript ) .
-* An Info page is added to give more information about Huffman coding.
+*The Secure File Compression and Transfer System is a Python-based application designed to 
+ compress files and transfer them securely between a client and server over a network. 
+*The system uses the Huffman Coding algorithm to reduce file size and TCP/IP socket programming 
+ for reliable communication. 
+* DNS is used for server hostname resolution, while TLS provides encrypted communication during file transfer.
+* SHA-256 checksum verification is implemented to ensure file integrity.
+* The project combines file compression, networking, and security concepts in a single application.
 
 ## User Interface
 
